@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sagami Watch 1949 - Godzilla Minus Zero</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Libre+Baskerville:wght@400;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="top">
+        <div class="masthead">
+            <span class="issue-tag">POST-WAR MARITIME LOG - 1949</span>
+            <h1>SAGAMI WATCH</h1>
+            <p class="tagline">Coastal radio station notes & sea sightings - Godzilla Minus Zero</p>
+        </div>
+
+        <div class="top-right">
+            <div class="countdown-box">
+                <span class="small-label">NEXT RELEASE</span>
+                <div id="countdown">0d 0h 0m 0s</div>
+            </div>
+
+            <div class="top-buttons">
+                <button id="bw-btn" type="button">Minus Color: Off</button>
+                <button id="alarm-btn" type="button">Sound Alarm</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="ticker-bar">
+        <span id="sea-status"> Sea Condition: Rough swell near Sagami Bay</span>
+        <span>Declassified notes: <strong id="found-count">0</strong> of 5</span>
+    </div>
+
+    <main class="page-grid">
+        <!-- left side: coastal sonar screen -->
+        <section class="radar-section"> <div class="section-head">
+            <h2>Coastal Hydrophone</h2>
+            <button id="ping-btn" type="button">Send Ping</button>
+            </div>
+
+            <div class="radar-box">
+                <canvas id="radar" width="340" height="340"></canvas>
+            </div>
+
+            <div class="sector-btns">
+                <button class="sector-btn active" type="button" data-place="odo">Odo Island</button>
+                <button class="sector-btn" type="button" data-place="sagami">Sagami Bay</button>
+                <button class="sector-btn" type="button" data-place="tokyo">Tokyo Mouth</button>
+            </div>
+
+            <div id="radar-note" class="radar-note">
+                <strong>Odo Island (South Ridge)</strong>
+                <p>Two fishing boats came back early at dawn. Deep-sea fish floating near the reefs again.</p>
+            </div>
+        </section>
+        <!-- right side: 1949 logbook goes here om step 2-->
+        <section class="logbook-section">
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    </body>
+
+</html>
