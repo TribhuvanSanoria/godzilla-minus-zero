@@ -41,9 +41,10 @@
 
     <main class="page-grid">
         <!-- left side: coastal sonar screen -->
-        <section class="radar-section"> <div class="section-head">
-            <h2>Coastal Hydrophone</h2>
-            <button id="ping-btn" type="button">Send Ping</button>
+        <section class="radar-section">
+            <div class="section-head">
+                <h2>Coastal Hydrophone</h2>
+                <button id="ping-btn" type="button">Send Ping</button>
             </div>
 
             <div class="radar-box">
@@ -63,10 +64,106 @@
         </section>
         <!-- right side: 1949 logbook goes here om step 2-->
         <section class="logbook-section">
+            <div class="tab-bar">
+                <button class="tab-btn active" type="button" data-tab="logs">Field Logs</button>
+                <button class="tab-btn" type="button" data-tab="boats">Boat Reports</button>
+                <button class="tab-btn" type="button" data-tab="about">Station Note</button>
+            </div>
+
+            <!-- Tab 1: Field Logs with 5 clickable ink redactions-->
+            <div class="tab-panel active" id="tab-logs">
+                <p class="hint-text">Click blacked-out ink strips to read censored lines.</p>
+
+                <article class="log-entry">
+                    <div class="log-meta">NOV 12, 1949 -ODO ISLAND POST
+                    </div>
+                    <p>
+                        No storm on the barometer, yet water pulled back thirty feet before dusk.
+                        Two watchmen saw <span class="redact">burned dorsal fins breaking the surface</span>
+                        roughly a mile offshore. Telegraph line to Tokyo went dead ten minutes later.
+                    </p>
+                </article>
+
+                <article class="log-entry">
+                    <div class="log-meta">NOV 19, 1949 - SAGAMI BAY BUOY 4</div>
+                    <p>
+                        patrol cutter drifted back into port without its crew. logbook stopped mid-page
+                        and left <span class="redact">a layer of black ash across the wheelhouse</span>.
+                        Dock officers brought in <span class="redact">Geiger counters that maxed out immidiately</span>
+                    </p>
+                </article>
+
+                <article class="log-entry">
+                    <div class="log-meta">DEC 02, 1949 - TOKYO BAY ENTRANCE</div>
+                    <p>
+                        Low rumble picked up on the south hydrophone at 03:10. Operator logged a
+                        <span class="redact">second heavy echo moving in from the east</span>
+                        City council ordered the <span class="redact">coastal evacuation notice kept quiet until
+                            morning.</span>
+                    </p>
+                </article>
+            </div>
+
+            <!-- Tab 2: Boat Reports -->
+            <div class="tab-panel" id="tab-boats">
+                <table class="boat-table">
+                    <thead>
+                        <tr>
+                            <th>vessel</th>
+                            <th>Last Area</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Shinsei Maru</td>
+                            <td>Odo South Reef</td>
+                            <td>Returned early</td>
+                        </tr>
+                        <tr>
+                            <td>Patrol Boat 04</td>
+                            <td>Sagami Port</td>
+                            <td>No radio reply</td>
+                        </tr>
+                        <tr>
+                            <td>Kuroshio Trawler</td>
+                            <td>Uraga Channel</td>
+                            <td>Engine Stalled</td>
+                        </tr>
+                        <tr>
+                            <td>Buoy Tender</td>
+                            <td>Tokyo Mouth</td>
+                            <td>Anchor cable snapped</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Tab 3: Station Note -->
+            <div class="tab-panel" id="tab-about">
+                <p>
+                    Sagami Watch is a small fan-built 1949 maritime listening post inspired by <em>Godzilla Minus
+                        Zero</em>.
+                </p>
+                <p>
+                    Use the sonar on the left to ping different coastal zones, uncover the five censored lines in the
+                    field logs, or switch on Minus color for the 1949 black-and-white film look.
+                </p>
+            </div>
         </section>
     </main>
 
+    <footer class="site-footer">
+        <div class="footer-row"> <span> SAGAMI BAY LISTENING POST // 1949</span>
+            <span>Built by <a href="https://github.com/TribhuvanSanoria" target="_blank"
+                    rel="noopener">Tribhuvan</a></span>
+        </div>
+        <p class="disclaimer">
+            Unofficial fan-made project built for fun. Not affiliated with Toho Co., Ltd., Takashi Yamazaki, or the
+            Godzilla Minus Zero production team.
+        </p>
+    </footer>
     <script src="script.js"></script>
-    </body>
+</body>
 
 </html>
